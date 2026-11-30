@@ -1,0 +1,22 @@
+{
+    "versionName":  "1.0.5",
+    "build":  6,
+    "minBuild":  0,
+    "date":  "2026-11-30",
+    "notes":  "• The colours of the new Golden Clinic logo in the app.",
+    "apk":  {
+                "file":  "GoldenCallerID_6.apk",
+                "size":  31585935,
+                "sha256":  "98a2fcb6bfec13c8a2586e6afe5a105256653f0a7c740bc6636e3dc5ac6aeed2"
+            },
+    "apk64":  {
+                  "file":  "GoldenCallerID_6.apk",
+                  "size":  31585935,
+                  "sha256":  "98a2fcb6bfec13c8a2586e6afe5a105256653f0a7c740bc6636e3dc5ac6aeed2"
+              },
+    "apk32":  {
+                  "file":  "GoldenCallerID_6.apk",
+                  "size":  31585935,
+                  "sha256":  "98a2fcb6bfec13c8a2586e6afe5a105256653f0a7c740bc6636e3dc5ac6aeed2"
+              }
+}
