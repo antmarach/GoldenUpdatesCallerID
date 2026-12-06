@@ -1,0 +1,22 @@
+{
+    "versionName":  "1.0.8",
+    "build":  9,
+    "minBuild":  0,
+    "date":  "2026-12-06",
+    "notes":  "• The app finds the clinic PC by its name, so the Caller ID keeps working when the PC\u0027s IP address changes.\n• The phone is now verified with Golden Clinic before calls are forwarded.",
+    "apk":  {
+                "file":  "GoldenCallerID_9.apk",
+                "size":  32283853,
+                "sha256":  "eb00e70a6ba44780794a3be746381013da5e8a3cdd767adf16320f5e32332630"
+            },
+    "apk64":  {
+                  "file":  "GoldenCallerID_9.apk",
+                  "size":  32283853,
+                  "sha256":  "eb00e70a6ba44780794a3be746381013da5e8a3cdd767adf16320f5e32332630"
+              },
+    "apk32":  {
+                  "file":  "GoldenCallerID_9.apk",
+                  "size":  32283853,
+                  "sha256":  "eb00e70a6ba44780794a3be746381013da5e8a3cdd767adf16320f5e32332630"
+              }
+}
